@@ -41,10 +41,16 @@
             Um encontro estratégico para profissionais da contabilidade que desejam compreender os impactos da Reforma Tributária, antecipar riscos, identificar 	    passivos e ampliar sua atuação consultiva junto aos seus clientes.
           </p>
 
-          <div class="hero__bullets">
-            <div class="bullet">Reforma Tributária</div>
-	    <div class="bullet">O que seu cliente vai perder se você não agir agora?</div>
-            <div class="bullet">Visão prática e estratégica para escritórios</div>
+                    <div class="hero__bullets">
+            <button class="bullet bullet--interactive" data-modal="modal-reforma" type="button">
+              Reforma Tributária
+            </button>
+            <button class="bullet bullet--interactive" data-modal="modal-perda" type="button">
+              O que seu cliente vai perder se você não agir agora?
+            </button>
+            <button class="bullet bullet--interactive" data-modal="modal-visao" type="button">
+              Visão prática e estratégica para escritórios
+            </button>
             <div class="bullet">Inscrição simples pelo fluxo oficial</div>
           </div>
 
@@ -127,6 +133,64 @@
         </div>
       </div>
     </section>
+
+    <div class="modal-overlay" id="modal-overlay"></div>
+
+    <div class="modal-card" id="modal-reforma" aria-hidden="true" role="dialog" aria-modal="true">
+      
+      <h3>Reforma Tributária</h3>
+      <p>
+        Entenda o que muda no sistema tributário, quais etapas da transição exigem preparação desde já
+        e como o escritório pode orientar seus clientes antes que os impactos cheguem ao caixa,
+        aos processos e à operação.
+      </p>
+      <p>
+        Mais do que acompanhar a mudança, o escritório precisa assumir um papel ativo na leitura do cenário,
+        na preparação dos clientes e na construção de caminhos seguros para adaptação.
+      </p>
+      <div class="modal-card__footer">
+        <a class="btn btn--primary" href="https://typebot.co/vocare-crc" target="_blank" rel="noopener noreferrer">Fazer inscrição</a>
+        <button class="btn btn--ghost-dark modal-close-btn" type="button">Fechar</button>
+      </div>
+    </div>
+
+    <div class="modal-card" id="modal-perda" aria-hidden="true" role="dialog" aria-modal="true">
+      
+      <h3>O que seu cliente vai perder se você não agir agora?</h3>
+      <p>
+        O risco não é abstrato: ele aparece em passivos ocultos, perda de previsibilidade financeira,
+        atraso na adaptação à nova lógica tributária e desperdício de ativos tributários que muitas empresas
+        sequer sabem que possuem.
+      </p>
+      <p>
+        Quando o escritório não antecipa esse movimento, o cliente pode perder caixa, tempo, segurança
+        e oportunidades relevantes de recuperação e reorganização tributária.
+      </p>
+      <div class="modal-card__footer">
+        <a class="btn btn--primary" href="https://typebot.co/vocare-crc" target="_blank" rel="noopener noreferrer">Fazer inscrição</a>
+        <button class="btn btn--ghost-dark modal-close-btn" type="button">Fechar</button>
+      </div>
+    </div>
+
+    <div class="modal-card" id="modal-visao" aria-hidden="true" role="dialog" aria-modal="true">
+      
+      <h3>Visão prática e estratégica para escritórios</h3>
+      <p>
+        O escritório pode ir além da leitura técnica e assumir uma atuação consultiva mais robusta,
+        ajudando o cliente a compreender riscos, identificar passivos, enxergar oportunidades e tomar
+        decisões mais bem fundamentadas.
+      </p>
+      <p>
+        O valor está em transformar conhecimento tributário em orientação prática, proteção patrimonial
+        e geração de valor real para a carteira de clientes.
+      </p>
+      <div class="modal-card__footer">
+        <a class="btn btn--primary" href="https://typebot.co/vocare-crc" target="_blank" rel="noopener noreferrer">Fazer inscrição</a>
+        <button class="btn btn--ghost-dark modal-close-btn" type="button">Fechar</button>
+      </div>
+    </div>
+
   </main>
+  <script src="script.js"></script>
 </body>
 </html>
